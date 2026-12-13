@@ -1204,7 +1204,7 @@ nav button{font-size:11px!important}
 
 <script>
 'use strict';
-const API = 'https://yxoakverustsnnglzdiy.supabase.co/functions/v1/english-tutor?api=1';
+const API = 'https://yomi-api.wordbook-tg.workers.dev/functions/v1/english-tutor?api=1';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store = { get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch{ return d; } }, set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch{} } };
